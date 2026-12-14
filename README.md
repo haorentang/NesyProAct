@@ -2,6 +2,8 @@
 
 Official code for **"NesyProAct: Proactive Neural-Symbolic Control for Web Agents"** (NeurIPS 2026).
 
+**Author homepage:** https://haorentang.github.io
+
 NesyProAct turns a ReAct-style web agent into an execution-aware decision process. Instead of assuming
 that every click or keystroke had its intended effect, the agent states, before each step, what should
 become observable on the page if the step succeeds, and checks it on the live page after acting.
